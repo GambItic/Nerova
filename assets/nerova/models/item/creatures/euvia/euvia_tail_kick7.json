@@ -4,7 +4,7 @@
 	"texture_size": [64, 64],
 	"textures": {
 		"2": "nerova:item/creatures/euvia/euvia_pattern_b",
-		"particle": "enerova:item/creatures/euvia/euvia_pattern_b"
+		"particle": "nerova:item/creatures/euvia/euvia_pattern_b"
 	},
 	"elements": [
 		{

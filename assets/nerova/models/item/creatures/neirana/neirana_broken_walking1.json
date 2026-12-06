@@ -4,7 +4,7 @@
 	"texture_size": [64, 64],
 	"textures": {
 		"3": "block/texture",
-		"particle": "block/nairanaT"
+		"particle": "nerova:item/creatures/neirana/neirana_pattern_a"
 	},
 	"elements": [
 		{
