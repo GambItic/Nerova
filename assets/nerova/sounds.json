@@ -17,6 +17,44 @@
 			"nerova:safe_zone"
 		]
 	},
+
+	"entity.heavy_steps":{
+		"sounds":[
+			"nerova:heavy_steps0",
+			"nerova:heavy_steps1",
+			"nerova:heavy_steps2"
+		]
+	},
+	"neirana.call":{
+		"sounds":[
+			"nerova:neirana_call0",
+			"nerova:neirana_call1",
+			"nerova:neirana_call2"
+		]
+	},
+	"neirana.aggresive_call":{
+		"sounds":[
+			"nerova:neirana_aggresive_call"
+		]
+	},
+	"neirana.help_vocal":{
+		"sounds":[
+			"nerova:neirana_help_vocal"
+		]
+	},
+	"neirana.tapdall_call":{
+		"sounds":[
+			"nerova:neirana_tapdall_call"
+		]
+	},
+	"sirounote.call":{
+		"sounds":[
+			"nerova:sirounote_call0",
+			"nerova:sirounote_call1",
+			"nerova:sirounote_call2"
+		]
+	},
+
 	"effects.poison":{
 		"subtitle": "Hallucinations",
 		"sounds":[
